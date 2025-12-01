@@ -1,6 +1,5 @@
 let value = "";
 let result = "";
-let equal = "";
 
 let display = document.querySelector(".display");
 display.innerText = 0;
@@ -89,9 +88,4 @@ buttons.forEach((button) => {
     }
   });
 });
-
-const str = "123*456";
-const results = str.match(/[+\-*/%].*/)[0];
-
-console.log(results);
 
